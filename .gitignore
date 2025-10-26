@@ -1,0 +1,7 @@
+.pio
+.vscode
+
+# Ignore build and system files
+.idea/
+build/
+.DS_Store
