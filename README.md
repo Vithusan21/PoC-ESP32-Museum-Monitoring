@@ -61,7 +61,7 @@ Le système est capable de détecter la présence et le mouvement, de mesurer la
 
 ### 1. Clonage du dépôt
 ```bash
-git clone https://github.com/<votre-nom-utilisateur>/<nom-du-depot>.git
+git clone https://github.com/Vithusan21/PoC-ESP32-Museum-Monitoring.git
 cd <nom-du-depot>
 ```
 
